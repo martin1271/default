@@ -1,4 +1,4 @@
-# 每日美股篩選報告 — 2026-12-12
+# 每日美股篩選報告 — 2026-12-15
 
 篩選條件:強勢板塊 (板塊 ETF YTD 前 3 名) ・ EMA 多頭排列 (價格 > EMA20 > EMA50 > EMA200) ・ YTD ≥ +50% ・ 期權巨鯨異動單
 
@@ -6,25 +6,25 @@
 
 | 排名 | 板塊 | ETF | YTD | 入選 |
 |---|---|---|---|---|
-| 1 | 能源 (Energy) | XLE | +31.4% | ✅ |
-| 2 | 必需消費 (Consumer Staples) | XLP | +17.1% | ✅ |
-| 3 | 醫療保健 (Health Care) | XLV | +16.8% | ✅ |
-| 4 | 房地產 (Real Estate) | XLRE | +10.5% |  |
-| 5 | 原物料 (Materials) | XLB | +9.5% |  |
-| 6 | 資訊科技 (Information Technology) | XLK | +8.5% |  |
-| 7 | 工業 (Industrials) | XLI | +4.3% |  |
-| 8 | 金融 (Financials) | XLF | +0.1% |  |
-| 9 | 公用事業 (Utilities) | XLU | -1.2% |  |
-| 10 | 非必需消費 (Consumer Discretionary) | XLY | -2.0% |  |
-| 11 | 通訊服務 (Communication Services) | XLC | -4.2% |  |
+| 1 | 能源 (Energy) | XLE | +29.3% | ✅ |
+| 2 | 必需消費 (Consumer Staples) | XLP | +16.4% | ✅ |
+| 3 | 醫療保健 (Health Care) | XLV | +15.2% | ✅ |
+| 4 | 房地產 (Real Estate) | XLRE | +11.0% |  |
+| 5 | 原物料 (Materials) | XLB | +6.9% |  |
+| 6 | 資訊科技 (Information Technology) | XLK | +6.6% |  |
+| 7 | 工業 (Industrials) | XLI | +2.8% |  |
+| 8 | 公用事業 (Utilities) | XLU | -0.1% |  |
+| 9 | 非必需消費 (Consumer Discretionary) | XLY | -2.0% |  |
+| 10 | 金融 (Financials) | XLF | -2.0% |  |
+| 11 | 通訊服務 (Communication Services) | XLC | -6.1% |  |
 
 ## 二、通過篩選的個股
 
 | 代碼 | 名稱 | 板塊 | 收盤價 | YTD | EMA20 | EMA50 | EMA200 | 異動單 |
 |---|---|---|---|---|---|---|---|---|
-| **BIIB** | Biogen | 醫療保健 | 301.84 | +69.7% | 278.14 | 258.22 | 219.26 | — |
-| **DGX** | Quest Diagnostics | 醫療保健 | 264.44 | +54.7% | 263.86 | 254.75 | 226.48 | — |
-| **LH** | Labcorp | 醫療保健 | 377.94 | +51.6% | 373.96 | 357.23 | 312.89 | — |
+| **BIIB** | Biogen | 醫療保健 | 296.69 | +66.8% | 281.82 | 261.32 | 220.80 | — |
+| **DGX** | Quest Diagnostics | 醫療保健 | 265.26 | +55.2% | 263.87 | 255.46 | 227.19 | — |
+| **LH** | Labcorp | 醫療保健 | 374.84 | +50.3% | 374.16 | 358.60 | 314.11 | — |
 
 ## 三、期權巨鯨異動明細
 
